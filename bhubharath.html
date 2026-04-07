@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding: 0px 0px;
+        }
+
+
+        .top-header {
+            background-color: green;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 130px;
+        }
+
+        .class-header {
+            width: 80px;
+            height: 90px;
+            background-color: #ddd;
+            border: 2px solid white;
+            object-fit: cover;
+        }
+
+        .tglogo {
+            display: flex;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .title-block {
+            text-align: center;
+            font-size: 100%;
+        }
+
+        .title-block h1 {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: sans-serif;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .title-block h1 .lang-text {
+            font-weight: normal;
+        }
+
+        .title-block h2 {
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-top: 5px;
+            color: #ddd;
+        }
+
+        .logo {
+            width: 115px;
+            height: auto;
+            background-color: transparent;
+            gap: 80px;
+        }
+
+
+
+        .main-nav {
+            background-color: darkgreen;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 0px;
+            font-size: 14px;
+            font-family: sans-serif;
+            position: sticky;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 4px 0px;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links li a:hover {
+            color: skyblue;
+        }
+
+        .disclaimer-marquee {
+            flex-grow: 0;
+            margin: 10px 30px;
+            color: white;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            white-space: nowrap;
+
+        }
+
+        .disclaimer-marquee span {
+            font-weight: bold;
+            margin-right: 5px;
+            color: #8bc34a;
+            font-size: 20px;
+        }
+
+        .nav-right-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .nav-right-actions a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero-section {
+            flex-grow: 1;
+            background: linear-gradient(to bottom, #1e5799 0%, #2989d8 50%, #7db9e8 60%, #8bc34a 60%, #4caf50 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding: 5% 10%;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 1200px;
+            width: 100%;
+            background-color: transparent;
+        }
+
+        .farmer-illustration {
+            width: 350px;
+            height: 350px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        .farmer-illustration::after {
+            content: 'Farmer Image Placeholder';
+            position: absolute;
+            top: 50%;
+            color: #666;
+        }
+
+        .hero-text {
+            color: white;
+            max-width: 600px;
+        }
+
+        .bot-badge {
+            background-color: #1b4b9b;
+            color: white;
+            padding: 8px 25px;
+            border-radius: 25px;
+            font-size: 24px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+        }
+
+        .bhu-mitra-btn {
+            position: absolute;
+            bottom: 30px;
+            right: 40px;
+            background-color: #2b56a1;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+
+
+        .latest-announcements {
+            background-color: darkgreen;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 15px;
+            font-size: 14px;
+            font-weight: 500;
+            font-family: sans-serif;
+            gap: 10px;
+            flex-grow: 1;
+        }
+
+        .latest-announcements-title {
+            font-weight: bold;
+            white-space: nowrap;
+            font-size: 25px;
+
+        }
+
+        .note {
+            vertical-align: middle;
+            padding: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="top-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Kalvakuntla_Chandrashekar_Rao.png" width="10%"
+            height="15%" alt="">
+
+        <div class="tglogo">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/61/Emblem_of_Telangana.svg/1280px-Emblem_of_Telangana.svg.png"
+                width="100px" alt="">
+
+            <div class="title-block">
+                <h1>
+                    BHU BHARATI
+                    <span class="lang-text">భూభారతి</span>
+                    <span class="lang-text">بھو بھارتی</span>
+                </h1>
+                <h2>RECORD OF RIGHTS</h2>
+            </div>
+            <img class="logo" src="https://bhubharati.telangana.gov.in/assets/images/BhubhartuNewLogo.png" width="10%"
+                alt="">
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR67QkYNCyFD6wfhqMnGWIQ-qaFypmXtJNVEQ&s"
+            width="10%" height="15%" alt="">
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="#" style="color: #ccc;">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">User Manuals</a></li>
+            <li><a href="#">FAQ</a></li>
+        </ul>
+
+        <div class="disclaimer-marquee">
+            <span>⚠️ Disclaimer :</span>
+            <marquee behavior="scroll" direction="left" scrollamount="5">
+                Government of Telangana. Unauthorized use or reproduction is strictly prohibited.
+            </marquee>
+        </div>
+
+        <div class="nav-right-actions">
+            <a href="#">తెలుగు</a>
+            <span>|</span>
+            <a href="#">🔒 Login</a>
+        </div>
+    </nav>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Kalvakuntla_Chandrashekar_Rao.png" width="20%"
+                alt="">
+
+            <div class="hero-text">
+                <div class="bot-badge">భూమిత్ర</div>
+                <p>ప్రజా ప్రభుత్వం ఇచ్చిన హామీ ప్రకారం అన్ని సమస్యలకు కారణమైన ధరణి స్థానంలో న్యాయమైన సేవలు అందించడానికి
+                    కొత్త ఆర్‌డర్ చట్టం చేసింది. ఈ విధానానికి అనుగుణంగా ‘భూ భారతి’ పోర్టల్ ద్వారా రైతులు పారదర్శకంగా,
+                    వేగవంతంగా తమ భూ వివరాలను తెలుసుకోవడంతో పాటు రిజిస్ట్రేషన్, మ్యూటేషన్, వారసత్వ నమోదు లాంటి సేవలను
+                    రెవెన్యూ శాఖ ద్వారా అందించడానికి అన్ని చర్యలు చేపడుతున్నాం.</p>
+                <p>మీరిచ్చిన వివరాలతో సరియైన సమాచారం ఇవ్వడానికి ఈ బాjpgట్ తోడ్పడుతుంది.</p>
+            </div>
+        </div>
+
+        <a href="#" class="bhu-mitra-btn">
+            Bhu Mitra
+        </a>
+    </main>
+
+    <div class="latest-announcements">
+        <span class="latest-announcements-title">Latest Announcements & Updates :</span>
+        <marquee class="note" behavior="scroll" direction="left" scrollamount="4"> For assistance or inquiries, please
+            contact
+            our toll number at +91 40-29313999(10AM - 5PM)
+
+        </marquee>
+    </div>
+</body>
+
+</html>
